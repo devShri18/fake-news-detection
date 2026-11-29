@@ -1,0 +1,325 @@
+{
+  "best_model": "Passive Aggressive Classifier (Calibrated)",
+  "selected_metrics": {
+    "model_name": "Passive Aggressive Classifier (Calibrated)",
+    "accuracy": 0.9461,
+    "precision": 0.9432,
+    "recall": 0.9492,
+    "f1_score": 0.9462,
+    "confusion_matrix": {
+      "true_negative": 595,
+      "false_positive": 36,
+      "false_negative": 32,
+      "true_positive": 598,
+      "raw": [
+        [
+          595,
+          36
+        ],
+        [
+          32,
+          598
+        ]
+      ]
+    },
+    "classification_report": {
+      "REAL (0)": {
+        "precision": 0.94896331738437,
+        "recall": 0.9429477020602218,
+        "f1-score": 0.9459459459459459,
+        "support": 631.0
+      },
+      "FAKE (1)": {
+        "precision": 0.943217665615142,
+        "recall": 0.9492063492063492,
+        "f1-score": 0.9462025316455697,
+        "support": 630.0
+      },
+      "accuracy": 0.9460745440126883,
+      "macro avg": {
+        "precision": 0.946090491499756,
+        "recall": 0.9460770256332856,
+        "f1-score": 0.9460742387957578,
+        "support": 1261.0
+      },
+      "weighted avg": {
+        "precision": 0.9460927697121941,
+        "recall": 0.9460745440126883,
+        "f1-score": 0.9460741370567809,
+        "support": 1261.0
+      }
+    }
+  },
+  "models_compared": {
+    "logistic_regression": {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.9278,
+      "precision": 0.909,
+      "recall": 0.9508,
+      "f1_score": 0.9294,
+      "confusion_matrix": {
+        "true_negative": 571,
+        "false_positive": 60,
+        "false_negative": 31,
+        "true_positive": 599,
+        "raw": [
+          [
+            571,
+            60
+          ],
+          [
+            31,
+            599
+          ]
+        ]
+      },
+      "classification_report": {
+        "REAL (0)": {
+          "precision": 0.9485049833887044,
+          "recall": 0.9049128367670365,
+          "f1-score": 0.9261962692619627,
+          "support": 631.0
+        },
+        "FAKE (1)": {
+          "precision": 0.9089529590288316,
+          "recall": 0.9507936507936507,
+          "f1-score": 0.9294026377036463,
+          "support": 630.0
+        },
+        "accuracy": 0.9278350515463918,
+        "macro avg": {
+          "precision": 0.928728971208768,
+          "recall": 0.9278532437803436,
+          "f1-score": 0.9277994534828045,
+          "support": 1261.0
+        },
+        "weighted avg": {
+          "precision": 0.9287446540098623,
+          "recall": 0.9278350515463918,
+          "f1-score": 0.9277981821233908,
+          "support": 1261.0
+        }
+      }
+    },
+    "passive_aggressive": {
+      "model_name": "Passive Aggressive Classifier (Calibrated)",
+      "accuracy": 0.9461,
+      "precision": 0.9432,
+      "recall": 0.9492,
+      "f1_score": 0.9462,
+      "confusion_matrix": {
+        "true_negative": 595,
+        "false_positive": 36,
+        "false_negative": 32,
+        "true_positive": 598,
+        "raw": [
+          [
+            595,
+            36
+          ],
+          [
+            32,
+            598
+          ]
+        ]
+      },
+      "classification_report": {
+        "REAL (0)": {
+          "precision": 0.94896331738437,
+          "recall": 0.9429477020602218,
+          "f1-score": 0.9459459459459459,
+          "support": 631.0
+        },
+        "FAKE (1)": {
+          "precision": 0.943217665615142,
+          "recall": 0.9492063492063492,
+          "f1-score": 0.9462025316455697,
+          "support": 630.0
+        },
+        "accuracy": 0.9460745440126883,
+        "macro avg": {
+          "precision": 0.946090491499756,
+          "recall": 0.9460770256332856,
+          "f1-score": 0.9460742387957578,
+          "support": 1261.0
+        },
+        "weighted avg": {
+          "precision": 0.9460927697121941,
+          "recall": 0.9460745440126883,
+          "f1-score": 0.9460741370567809,
+          "support": 1261.0
+        }
+      }
+    }
+  },
+  "dataset_info": {
+    "total_samples": 6303,
+    "train_samples": 5042,
+    "test_samples": 1261,
+    "features_extracted": 8000
+  },
+  "top_features": {
+    "indicative_of_fake": [
+      {
+        "term": "2016",
+        "weight": 5.7592,
+        "direction": "FAKE"
+      },
+      {
+        "term": "october",
+        "weight": 4.8448,
+        "direction": "FAKE"
+      },
+      {
+        "term": "article",
+        "weight": 3.5417,
+        "direction": "FAKE"
+      },
+      {
+        "term": "us",
+        "weight": 3.3684,
+        "direction": "FAKE"
+      },
+      {
+        "term": "november",
+        "weight": 3.2313,
+        "direction": "FAKE"
+      },
+      {
+        "term": "hillary",
+        "weight": 3.22,
+        "direction": "FAKE"
+      },
+      {
+        "term": "share",
+        "weight": 3.1015,
+        "direction": "FAKE"
+      },
+      {
+        "term": "election",
+        "weight": 3.0611,
+        "direction": "FAKE"
+      },
+      {
+        "term": "november 2016",
+        "weight": 3.0423,
+        "direction": "FAKE"
+      },
+      {
+        "term": "email",
+        "weight": 2.6267,
+        "direction": "FAKE"
+      },
+      {
+        "term": "via",
+        "weight": 2.6252,
+        "direction": "FAKE"
+      },
+      {
+        "term": "source",
+        "weight": 2.6125,
+        "direction": "FAKE"
+      },
+      {
+        "term": "wikileaks",
+        "weight": 2.5856,
+        "direction": "FAKE"
+      },
+      {
+        "term": "russia",
+        "weight": 2.4989,
+        "direction": "FAKE"
+      },
+      {
+        "term": "oct",
+        "weight": 2.4086,
+        "direction": "FAKE"
+      }
+    ],
+    "indicative_of_real": [
+      {
+        "term": "said",
+        "weight": 4.2492,
+        "direction": "REAL"
+      },
+      {
+        "term": "gop",
+        "weight": 3.2197,
+        "direction": "REAL"
+      },
+      {
+        "term": "obama",
+        "weight": 2.9291,
+        "direction": "REAL"
+      },
+      {
+        "term": "candidates",
+        "weight": 2.8027,
+        "direction": "REAL"
+      },
+      {
+        "term": "cruz",
+        "weight": 2.6498,
+        "direction": "REAL"
+      },
+      {
+        "term": "president",
+        "weight": 2.6301,
+        "direction": "REAL"
+      },
+      {
+        "term": "conservative",
+        "weight": 2.4802,
+        "direction": "REAL"
+      },
+      {
+        "term": "islamic state",
+        "weight": 2.465,
+        "direction": "REAL"
+      },
+      {
+        "term": "fox news",
+        "weight": 2.4415,
+        "direction": "REAL"
+      },
+      {
+        "term": "sanders",
+        "weight": 2.3928,
+        "direction": "REAL"
+      },
+      {
+        "term": "fox",
+        "weight": 2.3583,
+        "direction": "REAL"
+      },
+      {
+        "term": "republicans",
+        "weight": 2.3472,
+        "direction": "REAL"
+      },
+      {
+        "term": "monday",
+        "weight": 2.3135,
+        "direction": "REAL"
+      },
+      {
+        "term": "state",
+        "weight": 2.3115,
+        "direction": "REAL"
+      },
+      {
+        "term": "thursday",
+        "weight": 2.2805,
+        "direction": "REAL"
+      }
+    ]
+  },
+  "training_timestamp": "2026-10-29T08:40:05.601556+00:00",
+  "limitations": [
+    "Trained predominantly on English-language news corpus; may perform inconsistently on other languages.",
+    "Linguistic style patterns may not capture factual falsehoods written in formal neutral journalistic style.",
+    "Sensitive to temporal domain shift (news topics, emerging entities, novel slang post-training).",
+    "Short headlines (fewer than 15 words) provide sparse lexical cues and higher uncertainty.",
+    "Does not replace external fact-checking or investigative verification."
+  ]
+}
