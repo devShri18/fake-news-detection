@@ -1,0 +1,18 @@
+Attribute,Details
+Project Title,FAKE NEWS DETECTION USING NATURAL LANGUAGE PROCESSING AND MACHINE LEARNING
+Official GitHub Repository Link,https://github.com/devShri18/fake-news-detection
+Git Clone Command,git clone https://github.com/devShri18/fake-news-detection.git
+Target Branch,main
+Student Username,devShri18
+Academic Degree,B.Tech Computer Science & Engineering
+Project Type,AI/ML Capstone Project
+Primary ML Model,Passive-Aggressive Classifier (Platt Sigmoid Calibrated)
+Secondary ML Model,Logistic Regression (TF-IDF N-grams)
+Empirical Test Accuracy,94.61%
+Empirical Test F1-Score,94.62%
+Pytest Test Suite,25 passed / 25 total (100% pass rate)
+Dataset Size,"6,335 articles (3,171 REAL / 3,164 FAKE)"
+Backend Framework,Python FastAPI + Uvicorn + Pydantic v2 + SQLAlchemy
+Frontend Framework,React 18 + Vite + Tailwind CSS + Recharts + Framer Motion
+Fact Verification Engine,Hybrid Knowledge-Grounded Verifier + Live Wikipedia API
+One-Click Launcher,run_all.bat / run_all.ps1
