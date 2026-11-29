@@ -22,6 +22,7 @@ DOCS_DIR = os.path.join(PROJECT_ROOT, "docs")
 DOWNLOADS_DIR = os.path.dirname(PROJECT_ROOT) # C:\Users\asus\Downloads
 
 GITHUB_URL = "https://github.com/devShri18/fake-news-detection"
+DEPLOYMENT_URL = "https://devshri18.github.io/fake-news-detection/"
 PROJECT_TITLE = "FAKE NEWS DETECTION USING NATURAL LANGUAGE PROCESSING AND MACHINE LEARNING"
 SUB_TITLE = "B.Tech Computer Science and Engineering - Project & Code Submission Document"
 
@@ -100,10 +101,11 @@ def generate_submission_pdf(output_path):
     elements.append(Paragraph("PROJECT & CODE SUBMISSION DOCUMENT", title_style))
     elements.append(Paragraph(PROJECT_TITLE, sub_style))
 
-    # GITHUB HIGHLIGHT BOX
+    # GITHUB & DEPLOYMENT HIGHLIGHT BOX
     gh_box_data = [
-        [Paragraph(f"<b>OFFICIAL GITHUB CODE REPOSITORY LINK:</b><br/><font color='#0284C7' size='12'><b><u><a href='{GITHUB_URL}'>{GITHUB_URL}</a></u></b></font><br/><font color='#475569' size='8.5'>Clickable Link &bull; Public Repository &bull; Complete Source Code, Models, Tests &amp; Datasets Included</font>", styles['Normal'])],
-        [Paragraph(f"<b>Clone Command:</b> <font face='Courier' size='8.5'>git clone {GITHUB_URL}.git</font><br/><b>Primary Branch:</b> <font face='Courier' size='8.5'>main</font> &nbsp;|&nbsp; <b>Frameworks:</b> Python FastAPI + React Vite + Scikit-Learn", styles['Normal'])]
+        [Paragraph(f"<b>OFFICIAL GITHUB CODE REPOSITORY:</b><br/><font color='#0284C7' size='11'><b><u><a href='{GITHUB_URL}'>{GITHUB_URL}</a></u></b></font>", styles['Normal'])],
+        [Paragraph(f"<b>LIVE WEB DEPLOYMENT LINK:</b><br/><font color='#16A34A' size='11'><b><u><a href='{DEPLOYMENT_URL}'>{DEPLOYMENT_URL}</a></u></b></font><br/><font color='#475569' size='8'>Hosted via GitHub Pages / Vercel &bull; Production-Ready &bull; Publicly Accessible</font>", styles['Normal'])],
+        [Paragraph(f"<b>Git Clone:</b> <font face='Courier' size='8'>git clone {GITHUB_URL}.git</font> &nbsp;|&nbsp; <b>Branch:</b> <font face='Courier' size='8'>main</font>", styles['Normal'])]
     ]
     gh_table = Table(gh_box_data, colWidths=[530])
     gh_table.setStyle(TableStyle([

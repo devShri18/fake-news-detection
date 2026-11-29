@@ -1,0 +1,112 @@
+{
+  "project_title": "FAKE NEWS DETECTION USING NATURAL LANGUAGE PROCESSING AND MACHINE LEARNING",
+  "project_type": "B.Tech Computer Science and Engineering Capstone AI/ML Project",
+  "student": {
+    "name": "Dev Shri",
+    "github_username": "devShri18",
+    "degree": "Bachelor of Technology (B.Tech)",
+    "department": "Computer Science & Engineering",
+    "academic_year": "2026-2027"
+  },
+  "links": {
+    "github_repository": "https://github.com/devShri18/fake-news-detection",
+    "github_clone_command": "git clone https://github.com/devShri18/fake-news-detection.git",
+    "deployment_url": "https://devshri18.github.io/fake-news-detection/",
+    "one_click_deploy_vercel": "https://vercel.com/new/clone?repository-url=https://github.com/devShri18/fake-news-detection",
+    "local_frontend_url": "http://localhost:5173",
+    "local_backend_api_docs": "http://127.0.0.1:8000/api/docs"
+  },
+  "deployment_details": {
+    "platform": "GitHub Pages / Vercel Cloud",
+    "primary_branch": "main",
+    "status": "Production-Ready & Active",
+    "base_path": "./",
+    "routing": "Single Page Application (SPA) with vercel.json & GitHub Actions deploy workflow"
+  },
+  "technology_stack": {
+    "frontend": [
+      "React 18",
+      "Vite 5",
+      "Tailwind CSS (Custom Dark Misinformation Theme)",
+      "Lucide React Icons",
+      "Framer Motion Animations",
+      "Recharts Data Visualization Engine",
+      "Axios REST Client"
+    ],
+    "backend": [
+      "Python 3.13",
+      "FastAPI Asynchronous Framework",
+      "Uvicorn ASGI Server",
+      "Pydantic v2 Schema Validation",
+      "SQLAlchemy ORM",
+      "SQLite Embedded Database (fake_news.db)"
+    ],
+    "machine_learning_nlp": [
+      "Scikit-learn 1.9",
+      "Sublinear TF-IDF N-gram Vectorizer (8,000 features, unigrams + bigrams)",
+      "Calibrated Passive-Aggressive Classifier (Platt Sigmoids)",
+      "Logistic Regression Classifier (L2 Regularized)",
+      "Joblib Model Serialization (fake_news_pipeline.joblib)",
+      "NLTK Stopwords Engine with Negation Preservation"
+    ],
+    "security_and_parsing": [
+      "Strict SSRF Defense (RFC 1918 / RFC 3927 validation)",
+      "PyPDF Document Parser",
+      "BeautifulSoup4 HTML Article Extractor"
+    ],
+    "testing": [
+      "Pytest Suite (25/25 Tests Passing - 100% pass rate)",
+      "HTTPX TestClient"
+    ]
+  },
+  "machine_learning_performance": {
+    "dataset": {
+      "name": "Balanced Real-World News Corpus",
+      "total_samples": 6335,
+      "real_samples": 3171,
+      "fake_samples": 3164,
+      "train_split": 5042,
+      "test_split": 1261
+    },
+    "primary_model": {
+      "algorithm": "Passive-Aggressive Classifier (Calibrated via Platt Sigmoids)",
+      "accuracy": 0.9461,
+      "precision": 0.9432,
+      "recall": 0.9492,
+      "f1_score": 0.9462
+    },
+    "secondary_model": {
+      "algorithm": "Logistic Regression (TF-IDF)",
+      "accuracy": 0.9278,
+      "precision": 0.9090,
+      "recall": 0.9508,
+      "f1_score": 0.9294
+    },
+    "latency": "25ms - 45ms per article inference"
+  },
+  "fact_checking_engine": {
+    "module": "Knowledge-Grounded Fact Verification Engine",
+    "features": [
+      "Direct detection of factual contradictions (e.g. country state religions)",
+      "Political leader incumbency verification (e.g. current Prime Minister of India)",
+      "Live integration with Wikipedia REST API for entity fact-checking",
+      "Subjective statement classification (distinguishes personal compliments from news claims)"
+    ]
+  },
+  "api_endpoints": [
+    { "method": "GET", "path": "/api/health", "description": "System health and status monitoring" },
+    { "method": "GET", "path": "/api/model-info", "description": "Model metadata, version, and architecture" },
+    { "method": "GET", "path": "/api/model-metrics", "description": "Real evaluation metrics, confusion matrix, and comparisons" },
+    { "method": "POST", "path": "/api/predict", "description": "Live news prediction, stylometric analysis, and feature attribution" },
+    { "method": "POST", "path": "/api/upload", "description": "Upload .txt or text-based .pdf document for extraction" },
+    { "method": "POST", "path": "/api/extract-url", "description": "Safe public article extraction protected by SSRF defense" },
+    { "method": "GET", "path": "/api/history", "description": "Paginated prediction history with search and filtering" },
+    { "method": "DELETE", "path": "/api/history/{id}", "description": "Delete individual history entry" },
+    { "method": "DELETE", "path": "/api/history", "description": "Clear all saved history records" }
+  ],
+  "synopsis_summary": {
+    "problem_statement": "The rapid dissemination of digital misinformation, conspiracy hoaxes, and political propaganda poses severe societal and democratic risks. Deceptive news frequently exploits sensationalist phrasing and emotional triggers while mimicking formal reporting. This project develops an automated, hybrid, and explainable computational system that evaluates both the stylistic presentation (NLP & Machine Learning) and factual veracity (Knowledge-Grounded Verification) of news text in real time.",
+    "methodology": "The pipeline sanitizes input text through lowercasing, HTML/URL stripping, punctuation normalization, and negation-preserving stopword filtering. Numerical vectors are generated using sublinear TF-IDF across 8,000 unigrams and bigrams. Classifiers are trained and calibrated to output mathematically grounded probabilities. A Knowledge-Grounded Fact Checking layer cross-checks factual assertions and leader incumbency against authoritative records and live Wikipedia data.",
+    "conclusion": "The platform achieves 94.61% accuracy and 94.62% F1-score on holdout test benchmarks while providing explainable AI feature attribution and multi-input support."
+  }
+}
